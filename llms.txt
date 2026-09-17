@@ -2,10 +2,18 @@
 
 > Go service that sends email verification links and adds hard-bounced addresses to the suppression list.
 
+## What this repository proves
+
+User outcome: A stdlib-only Go REST helper plus verification-send and suppression-add flows — no third-party modules, drops into any net/http service.
+Use case: email-verification
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
 Language: go
 Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
 Canonical call: `infrai.Email.Send`
 
 Infrai capabilities used: email.send, email.suppression.add
+Runnable entry points: `main.go`
+Verification sources: README.md local verification
 Docs: https://docs.infrai.cc
 Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
